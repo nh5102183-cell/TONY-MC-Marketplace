@@ -14,3 +14,8 @@ android {
     }
     dependencies { implementation("androidx.core:core:1.15.0") }
 }
+
+tasks.withType<org.gradle.api.tasks.compile.JavaCompile>().configureEach {
+    sourceCompatibility = "17"
+    targetCompatibility = "17"
+}
