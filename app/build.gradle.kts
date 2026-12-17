@@ -19,3 +19,10 @@ tasks.withType<org.gradle.api.tasks.compile.JavaCompile>().configureEach {
     sourceCompatibility = "17"
     targetCompatibility = "17"
 }
+
+android {
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
